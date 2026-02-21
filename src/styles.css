@@ -1,0 +1,131 @@
+/* =========================================
+   ☀️ POKEDEX LIGHT TECH SOFT
+   ========================================= */
+
+:root {
+
+  /* ===== BASE ===== */
+  --color-background: #EEF2FF;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F1F5F9;
+  --color-border: #E2E8F0;
+
+  /* ===== BRAND ===== */
+  --color-primary: #2563EB;
+  --color-primary-hover: #1D4ED8;
+
+  /* ===== ACCENT ===== */
+  --color-accent: #FACC15;
+  --color-accent-hover: #EAB308;
+
+  /* ===== TEXT ===== */
+  --color-text: #1E293B;
+  --color-text-muted: #64748B;
+
+  /* ===== STATUS ===== */
+  --color-success: #22C55E;
+  --color-danger: #EF4444;
+  --color-warning: #F59E0B;
+}
+
+
+/* =========================================
+   🌍 GLOBAL
+   ========================================= */
+
+body {
+  margin: 0;
+  background: linear-gradient(
+    180deg,
+    var(--color-background) 0%,
+    #E0E7FF 100%
+  );
+  font-family: 'Segoe UI', sans-serif;
+  color: var(--color-text);
+}
+
+
+/* =========================================
+   📦 CARDS
+   ========================================= */
+
+.card {
+  background-color: var(--color-surface);
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid var(--color-border);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.08);
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   🔘 BUTTONS
+   ========================================= */
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.btn-accent {
+  background-color: var(--color-accent);
+  color: #111827;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  font-weight: 500;
+}
+
+.btn-accent:hover {
+  background-color: var(--color-accent-hover);
+}
+
+
+/* =========================================
+   🧢 NAVBAR
+   ========================================= */
+
+.navbar {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 16px 24px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+
+/* =========================================
+   📝 INPUTS
+   ========================================= */
+
+.input {
+  background-color: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: var(--color-text);
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}

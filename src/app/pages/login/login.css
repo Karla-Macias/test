@@ -1,0 +1,161 @@
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #fde2f3, #e0f7fa);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/*  CARD  */
+.login-card {
+  width: 380px;
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+/*  TITULOS  */
+.title {
+  color: #8233d6;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* ===== INPUTS ===== */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.input {
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #efc8f8;
+  background: #fdf0ff;
+  transition: 0.3s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #da99ff;
+  box-shadow: 0 0 0 3px #fdd6ff;
+}
+
+/* ===== BOTON ===== */
+.btn-pastel {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ac99ff, #c0a0e7);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-pastel:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   Bolita con ojitos ajlsdajskld owo
+========================= */
+/* CONTENEDOR */
+.mascot {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 25px auto;
+    position: relative;
+    transition: transform 0.3s ease;
+    animation: breathe 3s ease-in-out infinite;
+}
+
+/* Animación respiración suave */
+@keyframes breathe {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-4px); }
+}
+
+/* Cara */
+.face {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(145deg, #ffd6e8, #ffc2dd);
+    border-radius: 50%;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+/* OJOS ABIERTOS */
+.eye {
+    width: 18px;
+    height: 18px;
+    background: #3a3a3a;
+    border-radius: 50%;
+    position: absolute;
+    top: 45px;
+    transition: all 0.3s ease;
+}
+
+.eye.left { left: 32px; }
+.eye.right { right: 32px; }
+
+
+/* MEJILLAS */
+.blush {
+    width: 22px;
+    height: 12px;
+    background: rgba(255, 120, 170, 0.5);
+    border-radius: 50%;
+    position: absolute;
+    top: 70px;
+    filter: blur(2px);
+    transition: all 0.3s ease;
+}
+
+.blush.left { left: 22px; }
+.blush.right { right: 22px; }
+
+/* ESTADO CUANDO TAPA OJOS */
+.mascot.closed .face {
+    transform: rotate(-8deg);
+}
+
+/* Ojos cerrados */
+.mascot.closed .eye {
+    height: 3px;
+    width: 22px;
+    background: #444;
+    top: 52px;
+    border-radius: 2px;
+}
+
+.mascot.closed .eye.left {
+    transform: rotate(-15deg);
+}
+
+.mascot.closed .eye.right {
+    transform: rotate(15deg);
+}
+
+/* SONROJO MÁS INTENSO CUANDO CIERRA OJOS */
+.mascot.closed .blush {
+    background: rgba(255, 90, 150, 0.8);
+    transform: scale(1.2);
+}
